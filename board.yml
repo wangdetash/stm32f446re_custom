@@ -1,0 +1,16 @@
+board:
+  name: stm32f446re_custom
+  full_name: STM32F446RE Custom Board
+  vendor: Tashi
+  revision:
+    format: major.minor.patch
+    default: 1.0.0
+    exact: true
+    revisions:
+    - name: 1.0.0
+    - name: 1.1.0
+  socs:
+  - name: stm32f446xx
+    variants:
+    - name: stm32f446re
+     
